@@ -3,49 +3,149 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>À Propos | Sem PIERRE</title>
+    <title>Accueil | Sem PIERRE</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
-        body { background: #050a18; font-family: 'Plus Jakarta Sans', sans-serif; color: white; }
-        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.08); }
-        .gold-text { color: #d4af37; }
-        .gold-border { border-color: #d4af37; }
+        :root { --navy: #0b192c; --navy-2: #132846; --gold: #c89d3c; --surface: #f8fafc; }
+        body { background: var(--navy); font-family: 'Plus Jakarta Sans', sans-serif; color: #fff; overflow-x: hidden; }
+        .gold-text { color: var(--gold); }
+        .btn-gold { background: var(--gold); color: var(--navy); font-weight: 700; }
+        .btn-gold:hover { background: #b58b2e; }
+        .mobile-menu-active { display: flex !important; }
     </style>
 </head>
 <body>
-    <nav class="fixed w-full z-50 glass px-6 py-5">
-        <div class="max-w-7xl mx-auto flex justify-between items-center text-[10px] font-bold uppercase tracking-[0.2em]">
-            <div class="text-2xl italic font-black text-amber-500">SEM P.</div>
-            <div class="hidden md:flex gap-8">
-                <a href="index.html">Accueil</a>
-                <a href="apropos.html" class="text-amber-500">À propos</a>
-                <a href="engagement.html">Engagement</a>
-                <a href="vision.html">Vision</a>
-                <a href="idees.html">Réflexions</a>
-                <a href="impact.html">Impact</a>
-                <a href="contact.html">Contact</a>
-            </div>
+    <header class="fixed top-0 w-full z-50 bg-[#0b192c]/95 backdrop-blur border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="text-xl font-extrabold tracking-tight uppercase">
+                Sem <span class="gold-text">Pierre</span>
+            </a>
+            <nav class="hidden lg:flex items-center gap-6 text-xs font-semibold uppercase tracking-wider text-slate-200">
+                <a href="index.html" class="gold-text">Accueil</a>
+                <a href="apropos.html" class="hover:text-amber-400 transition">Biographie</a>
+                <a href="engagement.html" class="hover:text-amber-400 transition">Engagement</a>
+                <a href="vision.html" class="hover:text-amber-400 transition">Vision</a>
+                <a href="idees.html" class="hover:text-amber-400 transition">Réflexions</a>
+                <a href="impact.html" class="hover:text-amber-400 transition">Réalisations</a>
+                <a href="contact.html" class="btn-gold px-4 py-2 rounded-md">Contact</a>
+            </nav>
+            <button id="menu-btn" class="lg:hidden gold-text" aria-label="Menu">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
         </div>
-    </nav>
+        <div id="mobile-menu" class="hidden lg:hidden flex-col bg-[#0b192c] border-t border-white/10 px-6 py-5 gap-3 text-sm font-semibold">
+            <a href="index.html" class="gold-text">Accueil</a>
+            <a href="apropos.html">Biographie</a>
+            <a href="engagement.html">Engagement</a>
+            <a href="vision.html">Vision</a>
+            <a href="idees.html">Réflexions</a>
+            <a href="impact.html">Réalisations</a>
+            <a href="contact.html" class="btn-gold text-center py-2.5 rounded-md mt-2">Contact</a>
+        </div>
+    </header>
 
-    <main class="pt-40 pb-20 px-6 max-w-5xl mx-auto">
-        <div class="grid md:grid-cols-2 gap-12 items-start">
-            <div class="md:sticky md:top-40">
-                <h2 class="text-5xl font-black mb-6 uppercase italic">Héritage & <span class="gold-text">Rigueur</span></h2>
-                <div class="h-1 w-24 bg-amber-500 mb-8"></div>
-                <img src="sem-travail.jpg" class="rounded-[40px] border border-white/10 shadow-2xl">
-            </div>
-            <div class="glass p-10 rounded-[50px] space-y-6 text-slate-300 leading-relaxed text-lg">
-                <p>Je suis <strong class="text-white italic">Sem PIERRE</strong>. Mon parcours est le fruit d'une discipline constante et d'un engagement envers l'excellence académique.</p>
-                <div class="space-y-2 border-l-2 gold-border pl-6">
-                    <p class="text-white font-bold">Maîtrise en Administration des Affaires</p>
-                    <p class="text-white font-bold">Licence en Management</p>
-                    <p class="text-sm opacity-60 italic">Études approfondies en Comptabilité et Informatique</p>
+    <!-- Hero -->
+    <section class="pt-32 pb-20 px-6 bg-gradient-to-b from-[#0b192c] to-[#132846] border-b border-white/10">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-6">
+                <p class="text-xs uppercase tracking-[0.25em] gold-text font-bold">Leadership • Rigueur • Service public</p>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight">
+                    Bâtir des institutions fortes et un avenir durable.
+                </h1>
+                <p class="text-slate-300 text-lg leading-relaxed max-w-2xl">
+                    Professeur, entrepreneur et analyste (MBA, Licence en Management, comptabilité et informatique), Sem Pierre œuvre pour structurer des solutions concrètes au service de la communauté.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-2">
+                    <a href="contact.html" class="btn-gold px-6 py-3.5 rounded-md text-sm">Rejoindre la démarche</a>
+                    <a href="vision.html" class="px-6 py-3.5 rounded-md text-sm font-semibold border border-white/25 hover:border-amber-400 transition">Voir la vision</a>
                 </div>
-                <p>Je crois fermement que la transformation d'une nation repose sur trois piliers : <span class="gold-text font-bold text-sm">comprendre, structurer, agir.</span></p>
+            </div>
+            <div class="lg:col-span-5">
+                <div class="rounded-2xl overflow-hidden border border-white/15 bg-white/5 shadow-2xl">
+                    <img src="sem-travail.jpg" alt="Sem Pierre" class="w-full h-[420px] object-cover">
+                    <div class="p-5 bg-[#0b192c]/90 border-t border-white/10">
+                        <p class="text-sm font-bold">Sem PIERRE</p>
+                        <p class="text-xs text-slate-400">MBA • Management • Engagement communautaire</p>
+                    </div>
+                </div>
             </div>
         </div>
-    </main>
+    </section>
+
+    <!-- 3 Priorités (style 01 / 02 / 03) -->
+    <section class="py-20 px-6 bg-white text-slate-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+                <div>
+                    <p class="text-xs uppercase tracking-[0.2em] text-amber-700 font-bold">Priorités</p>
+                    <h2 class="text-3xl md:text-4xl font-extrabold mt-1">Trois axes d’action</h2>
+                </div>
+                <a href="engagement.html" class="text-sm font-bold text-[#0b192c] underline underline-offset-4">Découvrir l’engagement →</a>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <article class="p-8 rounded-xl border border-slate-200 bg-slate-50 flex flex-col justify-between">
+                    <div>
+                        <span class="text-3xl font-extrabold gold-text">01</span>
+                        <h3 class="text-xl font-bold mt-3 text-[#0b192c]">Éducation & Capital humain</h3>
+                        <p class="text-slate-600 mt-3 text-sm leading-relaxed">Former des cadres compétents et relier l’université aux besoins réels du marché.</p>
+                    </div>
+                    <a href="apropos.html" class="mt-6 text-xs font-bold uppercase tracking-wider text-[#0b192c]">Parcours académique →</a>
+                </article>
+                <article class="p-8 rounded-xl border border-slate-200 bg-slate-50 flex flex-col justify-between">
+                    <div>
+                        <span class="text-3xl font-extrabold gold-text">02</span>
+                        <h3 class="text-xl font-bold mt-3 text-[#0b192c]">Entrepreneuriat & Numérique</h3>
+                        <p class="text-slate-600 mt-3 text-sm leading-relaxed">Soutenir les PME, la transparence financière et la souveraineté technologique.</p>
+                    </div>
+                    <a href="vision.html" class="mt-6 text-xs font-bold uppercase tracking-wider text-[#0b192c]">Voir la vision →</a>
+                </article>
+                <article class="p-8 rounded-xl border border-slate-200 bg-slate-50 flex flex-col justify-between">
+                    <div>
+                        <span class="text-3xl font-extrabold gold-text">03</span>
+                        <h3 class="text-xl font-bold mt-3 text-[#0b192c]">Cohésion & Autonomie</h3>
+                        <p class="text-slate-600 mt-3 text-sm leading-relaxed">Renforcer les initiatives locales pour réduire la dépendance et créer de la valeur.</p>
+                    </div>
+                    <a href="impact.html" class="mt-6 text-xs font-bold uppercase tracking-wider text-[#0b192c]">Voir l’impact →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inscription / Infos publiques -->
+    <section class="py-16 px-6 bg-slate-100 text-slate-900 border-t border-slate-200">
+        <div class="max-w-4xl mx-auto bg-white p-8 md:p-10 rounded-2xl border border-slate-200 shadow-sm">
+            <h2 class="text-2xl font-extrabold text-[#0b192c]">Recevoir les notes et annonces</h2>
+            <p class="text-slate-600 text-sm mt-1">Inscription volontaire pour suivre les réflexions et rencontres publiques.</p>
+            <form class="grid sm:grid-cols-3 gap-4 mt-6" onsubmit="event.preventDefault(); alert('Merci, votre inscription a été enregistrée.');">
+                <input type="text" required placeholder="Prénom" class="px-4 py-3 rounded-lg border border-slate-300 text-sm">
+                <input type="email" required placeholder="Adresse e-mail" class="px-4 py-3 rounded-lg border border-slate-300 text-sm">
+                <button type="submit" class="btn-gold px-5 py-3 rounded-lg text-sm">S’inscrire</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-[#0b192c] text-slate-300 py-12 px-6 border-t border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-6 text-xs">
+            <div>
+                <p class="text-white font-bold text-sm">Sem PIERRE</p>
+                <p class="text-slate-400 mt-1">Site personnel de présentation et de réflexion stratégique.</p>
+            </div>
+            <div class="flex flex-wrap gap-5">
+                <a href="apropos.html" class="hover:text-white">Biographie</a>
+                <a href="vision.html" class="hover:text-white">Vision</a>
+                <a href="idees.html" class="hover:text-white">Réflexions</a>
+                <a href="contact.html" class="hover:text-white">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => menu.classList.toggle('mobile-menu-active'));
+    </script>
 </body>
 </html>
