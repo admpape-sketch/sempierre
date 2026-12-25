@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réflexions | Sem PIERRE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { background: #050a18; font-family: 'Plus Jakarta Sans', sans-serif; color: white; overflow-x: hidden; }
+        
+        .glass { 
+            background: rgba(255, 255, 255, 0.03); 
+            backdrop-filter: blur(15px); 
+            border: 1px solid rgba(255, 255, 255, 0.08); 
+        }
+
+        .gold-text { color: #d4af37; }
+        .gold-border { border-color: #d4af37; }
+
+        .article-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .article-card:hover {
+            transform: translateY(-8px);
+            background: rgba(212, 175, 55, 0.05);
+            border-color: rgba(212, 175, 55, 0.3);
+        }
+
+        .mobile-menu-active { display: flex !important; }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 glass px-6 md:px-12 py-5">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-black tracking-tighter uppercase italic gold-text">
+                SEM P<span class="text-white">.</span>
+            </div>
+            
+            <div class="hidden md:flex gap-8 text-[10px] font-bold uppercase tracking-[0.2em]">
+                <a href="index.html" class="hover:text-amber-500 transition">Accueil</a>
+                <a href="apropos.html" class="hover:text-amber-500 transition">À propos</a>
+                <a href="engagement.html" class="hover:text-amber-500 transition">Engagement</a>
+                <a href="vision.html" class="hover:text-amber-500 transition">Vision</a>
+                <a href="idees.html" class="text-amber-500 border-b-2 gold-border pb-1">Réflexions</a>
+                <a href="impact.html" class="hover:text-amber-500 transition">Impact</a>
+                <a href="contact.html" class="hover:text-amber-500 transition">Contact</a>
+            </div>
+
+            <button id="menu-btn" class="md:hidden gold-text">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden absolute top-20 left-0 w-full glass flex flex-col items-center py-8 gap-5 text-xs font-bold uppercase md:hidden">
+            <a href="index.html">Accueil</a>
+            <a href="apropos.html">À propos</a>
+            <a href="engagement.html">Engagement</a>
+            <a href="vision.html">Vision</a>
+            <a href="idees.html" class="text-amber-500 font-bold">Réflexions</a>
+            <a href="impact.html">Impact</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <main class="pt-48 pb-20 px-6 max-w-4xl mx-auto">
+        <h2 class="text-4xl md:text-5xl font-black mb-16 italic uppercase border-b-4 gold-border pb-6 tracking-tighter">
+            Réflexions <span class="gold-text">Stratégiques</span>
+        </h2>
+
+        <div class="space-y-10">
+            <article class="glass p-10 rounded-[45px] article-card">
+                <div class="flex items-center gap-4 mb-4">
+                    <span class="text-[10px] font-black text-amber-500 uppercase tracking-[0.2em] bg-amber-500/10 px-3 py-1 rounded-full italic">Souveraineté</span>
+                    <span class="text-[10px] text-slate-500 uppercase tracking-widest font-bold">Janvier 2026</span>
+                </div>
+                <h3 class="text-2xl md:text-3xl font-extrabold mt-2 leading-tight group-hover:gold-text">Pourquoi l’entrepreneuriat est une <br/>politique publique</h3>
+                <p class="text-slate-400 mt-6 text-base leading-relaxed font-light">
+                    Analyse de la structure économique comme base de la stabilité sociale. Comment transformer l'initiative privée en un moteur de développement collectif...
+                </p>
+                <div class="mt-8">
+                    <a href="#" class="text-xs font-black uppercase tracking-widest gold-text border-b gold-border pb-1 hover:text-white hover:border-white transition">Lire l'analyse complète</a>
+                </div>
+            </article>
+
+            <article class="glass p-10 rounded-[45px] article-card opacity-80 hover:opacity-100">
+                <div class="flex items-center gap-4 mb-4">
+                    <span class="text-[10px] font-black text-amber-500 uppercase tracking-[0.2em] bg-amber-500/10 px-3 py-1 rounded-full italic">Éducation</span>
+                    <span class="text-[10px] text-slate-500 uppercase tracking-widest font-bold">Décembre 2025</span>
+                </div>
+                <h3 class="text-2xl md:text-3xl font-extrabold mt-2 leading-tight">L'Université comme laboratoire <br/>du marché national</h3>
+                <p class="text-slate-400 mt-6 text-base leading-relaxed font-light">
+                    Repenser le lien entre les bancs de l'école et les besoins du secteur productif pour freiner la fuite des cerveaux.
+                </p>
+                <div class="mt-8">
+                    <a href="#" class="text-xs font-black uppercase tracking-widest gold-text border-b gold-border pb-1 hover:text-white hover:border-white transition">Lire l'analyse complète</a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <script>
+        const btn = document.getElementById('menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.onclick = () => {
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('mobile-menu-active');
+        };
+    </script>
+</body>
+</html>

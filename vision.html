@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vision Nationale | Sem PIERRE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { background: #050a18; font-family: 'Plus Jakarta Sans', sans-serif; color: white; overflow-x: hidden; }
+        
+        .glass { 
+            background: rgba(255, 255, 255, 0.03); 
+            backdrop-filter: blur(15px); 
+            border: 1px solid rgba(255, 255, 255, 0.08); 
+        }
+
+        .gold-text { color: #d4af37; }
+        .gold-border { border-right: 8px solid #d4af37; }
+
+        /* Efè limyè lò nan background nan */
+        .glow-vision {
+            position: absolute; width: 600px; height: 600px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.07) 0%, transparent 70%);
+            border-radius: 50%; z-index: -1; filter: blur(80px); 
+            bottom: -10%; left: -10%;
+        }
+
+        .vision-item {
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .vision-item:hover {
+            background: rgba(212, 175, 55, 0.08);
+            border-color: rgba(212, 175, 55, 0.3);
+            transform: translateX(10px);
+        }
+
+        .mobile-menu-active { display: flex !important; }
+    </style>
+</head>
+<body>
+    <div class="glow-vision"></div>
+
+    <nav class="fixed w-full z-50 glass px-6 md:px-12 py-5">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-black tracking-tighter uppercase italic gold-text">
+                SEM P<span class="text-white">.</span>
+            </div>
+            
+            <div class="hidden md:flex gap-8 text-[10px] font-bold uppercase tracking-[0.2em]">
+                <a href="index.html" class="hover:text-amber-500 transition">Accueil</a>
+                <a href="apropos.html" class="hover:text-amber-500 transition">À propos</a>
+                <a href="engagement.html" class="hover:text-amber-500 transition">Engagement</a>
+                <a href="vision.html" class="text-amber-500 border-b-2 border-amber-500 pb-1">Vision</a>
+                <a href="idees.html" class="hover:text-amber-500 transition">Réflexions</a>
+                <a href="impact.html" class="hover:text-amber-500 transition">Impact</a>
+                <a href="contact.html" class="hover:text-amber-500 transition">Contact</a>
+            </div>
+
+            <button id="menu-btn" class="md:hidden gold-text">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden absolute top-20 left-0 w-full glass flex flex-col items-center py-8 gap-5 text-xs font-bold uppercase md:hidden">
+            <a href="index.html">Accueil</a>
+            <a href="apropos.html">À propos</a>
+            <a href="engagement.html">Engagement</a>
+            <a href="vision.html" class="text-amber-500">Vision</a>
+            <a href="idees.html">Réflexions</a>
+            <a href="impact.html">Impact</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <main class="pt-48 pb-20 px-6 max-w-6xl mx-auto">
+        <div class="glass p-8 md:p-16 rounded-[60px] gold-border shadow-2xl relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-amber-500/5 rounded-full blur-3xl -mr-32 -mt-32"></div>
+
+            <h2 class="text-4xl md:text-7xl font-black mb-12 leading-tight uppercase tracking-tighter">
+                Technologie, <br/><span class="gold-text">Économie & Gouvernance</span>
+            </h2>
+
+            
+
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="space-y-8">
+                    <div class="p-8 rounded-[35px] vision-item group">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div class="w-10 h-10 rounded-full bg-amber-500/10 flex items-center justify-center text-amber-500">⚖️</div>
+                            <h4 class="font-bold text-xl text-amber-500">Cadre Légal Numérique</h4>
+                        </div>
+                        <p class="text-base text-slate-400 italic leading-relaxed">
+                            Moderniser les lois pour protéger l'innovation, sécuriser les investissements technologiques et garantir une souveraineté numérique réelle.
+                        </p>
+                    </div>
+
+                    <div class="p-8 rounded-[35px] vision-item group">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div class="w-10 h-10 rounded-full bg-amber-500/10 flex items-center justify-center text-amber-500">🏦</div>
+                            <h4 class="font-bold text-xl text-amber-500">Écosystème Favorable</h4>
+                        </div>
+                        <p class="text-base text-slate-400 italic leading-relaxed">
+                            Créer une fiscalité incitative et des zones d'innovation pour attirer les investissements productifs et dynamiser le marché local.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="relative aspect-square md:aspect-video lg:aspect-square flex items-center justify-center bg-slate-900/50 rounded-[50px] border border-white/5 group overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-br from-amber-500/5 to-transparent"></div>
+                    
+                    <div class="text-center p-8 z-10">
+                        <div class="w-20 h-20 bg-amber-500 rounded-full mx-auto mb-6 flex items-center justify-center shadow-2xl shadow-amber-500/20 group-hover:scale-110 transition duration-500 cursor-pointer">
+                            <svg class="w-8 h-8 text-white ml-1" fill="currentColor" viewBox="0 0 20 20"><path d="M4.516 7.548c0-.923.497-1.785 1.305-2.25l7.98-4.57c.81-.465 1.805-.465 2.614 0l7.98 4.57c.81.465 1.306 1.327 1.306 2.25v9.14c0 .922-.497 1.785-1.306 2.25l-7.98 4.57c-.81.465-1.805.465-2.614 0l-7.98-4.57c-.81-.465-1.305-1.327-1.305-2.25V7.548z" style="display:none"></path><path d="M6 4l10 6-10 6V4z"></path></svg>
+                        </div>
+                        <p class="text-xs font-black uppercase tracking-[0.3em] text-slate-500 group-hover:text-amber-500 transition">Vision Stratégique</p>
+                        <p class="text-[10px] text-slate-600 mt-2 italic">Sem PIERRE — Présentation 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const btn = document.getElementById('menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.onclick = () => {
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('mobile-menu-active');
+        };
+    </script>
+</body>
+</html>

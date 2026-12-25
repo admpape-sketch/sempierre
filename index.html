@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À Propos | Sem PIERRE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { background: #050a18; font-family: 'Plus Jakarta Sans', sans-serif; color: white; }
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.08); }
+        .gold-text { color: #d4af37; }
+        .gold-border { border-color: #d4af37; }
+    </style>
+</head>
+<body>
+    <nav class="fixed w-full z-50 glass px-6 py-5">
+        <div class="max-w-7xl mx-auto flex justify-between items-center text-[10px] font-bold uppercase tracking-[0.2em]">
+            <div class="text-2xl italic font-black text-amber-500">SEM P.</div>
+            <div class="hidden md:flex gap-8">
+                <a href="index.html">Accueil</a>
+                <a href="apropos.html" class="text-amber-500">À propos</a>
+                <a href="engagement.html">Engagement</a>
+                <a href="vision.html">Vision</a>
+                <a href="idees.html">Réflexions</a>
+                <a href="impact.html">Impact</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-40 pb-20 px-6 max-w-5xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-start">
+            <div class="md:sticky md:top-40">
+                <h2 class="text-5xl font-black mb-6 uppercase italic">Héritage & <span class="gold-text">Rigueur</span></h2>
+                <div class="h-1 w-24 bg-amber-500 mb-8"></div>
+                <img src="sem-travail.jpg" class="rounded-[40px] border border-white/10 shadow-2xl">
+            </div>
+            <div class="glass p-10 rounded-[50px] space-y-6 text-slate-300 leading-relaxed text-lg">
+                <p>Je suis <strong class="text-white italic">Sem PIERRE</strong>. Mon parcours est le fruit d'une discipline constante et d'un engagement envers l'excellence académique.</p>
+                <div class="space-y-2 border-l-2 gold-border pl-6">
+                    <p class="text-white font-bold">Maîtrise en Administration des Affaires</p>
+                    <p class="text-white font-bold">Licence en Management</p>
+                    <p class="text-sm opacity-60 italic">Études approfondies en Comptabilité et Informatique</p>
+                </div>
+                <p>Je crois fermement que la transformation d'une nation repose sur trois piliers : <span class="gold-text font-bold text-sm">comprendre, structurer, agir.</span></p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Sem PIERRE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Background Blue Royal fonse */
+        body { 
+            background: #050a18; 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            color: white; 
+            overflow-x: hidden; 
+        }
+
+        /* Efè Glassmorphism ak yon ti ekla lò */
+        .glass { 
+            background: rgba(255, 255, 255, 0.03); 
+            backdrop-filter: blur(20px); 
+            border: 1px solid rgba(212, 175, 55, 0.1); 
+        }
+
+        /* Koulè Lò (Gold) */
+        .gold-text { 
+            color: #d4af37; 
+        }
+
+        /* Efè limyè nan background nan */
+        .glow-sphere {
+            position: absolute; width: 500px; height: 500px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.05) 0%, transparent 70%);
+            border-radius: 50%; z-index: -1; filter: blur(60px); 
+            top: 50%; left: 50%; transform: translate(-50%, -50%);
+        }
+
+        /* Hover sou lyen yo */
+        .contact-link:hover {
+            color: #d4af37;
+            text-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+        }
+
+        .mobile-menu-active { display: flex !important; animation: fadeIn 0.3s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+    <div class="glow-sphere"></div>
+
+    <nav class="fixed w-full z-50 glass px-6 md:px-12 py-5 border-b border-white/5">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-black tracking-tighter uppercase italic gold-text">
+                SEM P<span class="text-white">.</span>
+            </div>
+            
+            <div class="hidden md:flex gap-8 text-[10px] font-bold uppercase tracking-[0.2em]">
+                <a href="index.html" class="hover:text-amber-500 transition">Accueil</a>
+                <a href="apropos.html" class="hover:text-amber-500 transition">À propos</a>
+                <a href="engagement.html" class="hover:text-amber-500 transition">Engagement</a>
+                <a href="vision.html" class="hover:text-amber-500 transition">Vision</a>
+                <a href="idees.html" class="hover:text-amber-500 transition">Réflexions</a>
+                <a href="impact.html" class="hover:text-amber-500 transition">Impact</a>
+                <a href="contact.html" class="text-amber-500 border-b-2 border-amber-500 pb-1">Contact</a>
+            </div>
+
+            <button id="menu-btn" class="md:hidden gold-text">
+                <svg id="menu-icon" class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden absolute top-20 left-0 w-full glass flex flex-col items-center py-8 gap-5 text-xs font-bold uppercase md:hidden text-center">
+            <a href="index.html">Accueil</a>
+            <a href="apropos.html">À propos</a>
+            <a href="engagement.html">Engagement</a>
+            <a href="vision.html">Vision</a>
+            <a href="idees.html">Réflexions</a>
+            <a href="impact.html">Impact</a>
+            <a href="contact.html" class="text-amber-500">Contact</a>
+        </div>
+    </nav>
+
+    <main class="pt-48 pb-20 px-6 text-center max-w-3xl mx-auto relative">
+        <h2 class="text-4xl md:text-5xl font-black mb-12 italic uppercase tracking-tighter">
+            Échanger, Réfléchir, <span class="gold-text">Construire</span>
+        </h2>
+
+        <div class="glass p-12 rounded-[60px] space-y-10 shadow-2xl relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-amber-700 via-amber-400 to-amber-700"></div>
+            
+            <div class="space-y-8">
+                <div>
+                    <span class="block text-[10px] uppercase tracking-[0.3em] text-slate-500 mb-2 font-bold font-bold">Email Professionnel</span>
+                    <a href="mailto:sem.pierre@email.com" class="contact-link block text-2xl font-bold transition italic tracking-tight">
+                        sem.pierre@email.com
+                    </a>
+                </div>
+
+                <div>
+                    <span class="block text-[10px] uppercase tracking-[0.3em] text-slate-500 mb-2 font-bold font-bold">Réseau Stratégique</span>
+                    <a href="https://linkedin.com/in/sem-pierre" target="_blank" class="contact-link block text-2xl font-bold transition uppercase">
+                        LinkedIn Profile
+                    </a>
+                </div>
+
+                <div class="pt-6">
+                    <span class="block text-[10px] uppercase tracking-[0.3em] text-amber-500 mb-3 font-bold font-bold">WhatsApp Direct</span>
+                    <a href="https://wa.me/509XXXXXXXX" target="_blank" class="block text-4xl font-black text-amber-500 tracking-tighter hover:scale-105 transition">
+                        +509 00 00 00 00
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <p class="mt-16 text-[10px] uppercase tracking-[0.5em] opacity-30 italic font-medium">
+            Sem PIERRE — Leadership & Intégrité
+        </p>
+    </main>
+
+    <script>
+        const btn = document.getElementById('menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const icon = document.getElementById('menu-icon');
+
+        btn.onclick = () => {
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('mobile-menu-active');
+            
+            if (!menu.classList.contains('hidden')) {
+                icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>';
+            } else {
+                icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>';
+            }
+        };
+    </script>
+</body>
+</html>
