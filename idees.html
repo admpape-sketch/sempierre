@@ -1,117 +1,87 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Réflexions | Sem PIERRE</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700;800&display=swap" rel="stylesheet">
-    <style>
-        body { background: #050a18; font-family: 'Plus Jakarta Sans', sans-serif; color: white; overflow-x: hidden; }
-        
-        .glass { 
-            background: rgba(255, 255, 255, 0.03); 
-            backdrop-filter: blur(15px); 
-            border: 1px solid rgba(255, 255, 255, 0.08); 
-        }
-
-        .gold-text { color: #d4af37; }
-        .gold-border { border-color: #d4af37; }
-
-        .article-card {
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            border: 1px solid rgba(255, 255, 255, 0.05);
-        }
-
-        .article-card:hover {
-            transform: translateY(-8px);
-            background: rgba(212, 175, 55, 0.05);
-            border-color: rgba(212, 175, 55, 0.3);
-        }
-
-        .mobile-menu-active { display: flex !important; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Réflexions | Sem PIERRE — Viktwa #60</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header class="fixed top-0 w-full z-50 bg-[#0b192c]/95 backdrop-blur text-white border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3">
+        <span class="text-lg sm:text-xl font-extrabold uppercase tracking-tight">Sem <span class="gold-text">Pierre</span></span>
+        <span class="hidden sm:inline-flex items-center px-2.5 py-0.5 rounded text-[11px] font-extrabold uppercase tracking-wider bg-[#c89d3c] text-[#0b192c]">
+          Viktwa #60
+        </span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-5 text-xs font-semibold uppercase tracking-wider">
+        <a href="index.html" class="hover:text-amber-400 transition">Accueil</a>
+        <a href="apropos.html" class="hover:text-amber-400 transition">Biographie</a>
+        <a href="engagement.html" class="hover:text-amber-400 transition">Engagement</a>
+        <a href="vision.html" class="hover:text-amber-400 transition">Vision</a>
+        <a href="idees.html" class="gold-text">Réflexions</a>
+        <a href="impact.html" class="hover:text-amber-400 transition">Réalisations</a>
+        <a href="contact.html" class="btn-gold px-4 py-2 rounded-md">Contact</a>
+      </nav>
+      <button id="menu-btn" class="lg:hidden gold-text text-xl" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden flex-col bg-[#0b192c] border-t border-white/10 px-6 py-4 gap-3 text-sm">
+      <a href="index.html">Accueil</a>
+      <a href="apropos.html">Biographie</a>
+      <a href="engagement.html">Engagement</a>
+      <a href="vision.html">Vision</a>
+      <a href="idees.html" class="gold-text">Réflexions</a>
+      <a href="impact.html">Réalisations</a>
+      <a href="contact.html" class="btn-gold text-center py-2 rounded-md">Contact</a>
+    </div>
+  </header>
 
-    <nav class="fixed w-full z-50 glass px-6 md:px-12 py-5">
-        <div class="max-w-7xl mx-auto flex justify-between items-center">
-            <div class="text-2xl font-black tracking-tighter uppercase italic gold-text">
-                SEM P<span class="text-white">.</span>
-            </div>
-            
-            <div class="hidden md:flex gap-8 text-[10px] font-bold uppercase tracking-[0.2em]">
-                <a href="index.html" class="hover:text-amber-500 transition">Accueil</a>
-                <a href="apropos.html" class="hover:text-amber-500 transition">À propos</a>
-                <a href="engagement.html" class="hover:text-amber-500 transition">Engagement</a>
-                <a href="vision.html" class="hover:text-amber-500 transition">Vision</a>
-                <a href="idees.html" class="text-amber-500 border-b-2 gold-border pb-1">Réflexions</a>
-                <a href="impact.html" class="hover:text-amber-500 transition">Impact</a>
-                <a href="contact.html" class="hover:text-amber-500 transition">Contact</a>
-            </div>
+  <section class="pt-32 pb-12 px-6 bg-[#0b192c] text-white">
+    <div class="max-w-5xl mx-auto">
+      <p class="section-label">Notes d’économie • Viktwa #60</p>
+      <h1 class="text-4xl md:text-5xl font-extrabold mt-2">Réflexions stratégiques</h1>
+    </div>
+  </section>
 
-            <button id="menu-btn" class="md:hidden gold-text">
-                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
-                </svg>
-            </button>
-        </div>
+  <main class="py-16 px-6 max-w-5xl mx-auto space-y-6">
+    <article class="card-clean p-8">
+      <div class="flex items-center gap-3 text-xs font-bold uppercase text-amber-700">
+        <span>Nord-Est</span><span class="text-slate-400">•</span><span class="text-slate-500">2026</span>
+      </div>
+      <h2 class="text-2xl font-extrabold text-[#0b192c] mt-2">Faire de la frontière et des plaines du Nord-Est un moteur d’emploi</h2>
+      <p class="text-slate-600 mt-3 leading-relaxed">Comment combiner infrastructures, douanes efficaces et soutien aux producteurs pour retenir la valeur dans le département.</p>
+    </article>
+    <article class="card-clean p-8">
+      <div class="flex items-center gap-3 text-xs font-bold uppercase text-amber-700">
+        <span>Finances publiques</span><span class="text-slate-400">•</span><span class="text-slate-500">2026</span>
+      </div>
+      <h2 class="text-2xl font-extrabold text-[#0b192c] mt-2">L’éthique du fonctionnaire au service du contrôle parlementaire</h2>
+      <p class="text-slate-600 mt-3 leading-relaxed">Pourquoi la compétence technique et la transparence budgétaire sont indispensables pour restaurer la confiance publique.</p>
+    </article>
+  </main>
 
-        <div id="mobile-menu" class="hidden absolute top-20 left-0 w-full glass flex flex-col items-center py-8 gap-5 text-xs font-bold uppercase md:hidden">
-            <a href="index.html">Accueil</a>
-            <a href="apropos.html">À propos</a>
-            <a href="engagement.html">Engagement</a>
-            <a href="vision.html">Vision</a>
-            <a href="idees.html" class="text-amber-500 font-bold">Réflexions</a>
-            <a href="impact.html">Impact</a>
-            <a href="contact.html">Contact</a>
-        </div>
-    </nav>
-
-    <main class="pt-48 pb-20 px-6 max-w-4xl mx-auto">
-        <h2 class="text-4xl md:text-5xl font-black mb-16 italic uppercase border-b-4 gold-border pb-6 tracking-tighter">
-            Réflexions <span class="gold-text">Stratégiques</span>
-        </h2>
-
-        <div class="space-y-10">
-            <article class="glass p-10 rounded-[45px] article-card">
-                <div class="flex items-center gap-4 mb-4">
-                    <span class="text-[10px] font-black text-amber-500 uppercase tracking-[0.2em] bg-amber-500/10 px-3 py-1 rounded-full italic">Souveraineté</span>
-                    <span class="text-[10px] text-slate-500 uppercase tracking-widest font-bold">Janvier 2026</span>
-                </div>
-                <h3 class="text-2xl md:text-3xl font-extrabold mt-2 leading-tight group-hover:gold-text">Pourquoi l’entrepreneuriat est une <br/>politique publique</h3>
-                <p class="text-slate-400 mt-6 text-base leading-relaxed font-light">
-                    Analyse de la structure économique comme base de la stabilité sociale. Comment transformer l'initiative privée en un moteur de développement collectif...
-                </p>
-                <div class="mt-8">
-                    <a href="#" class="text-xs font-black uppercase tracking-widest gold-text border-b gold-border pb-1 hover:text-white hover:border-white transition">Lire l'analyse complète</a>
-                </div>
-            </article>
-
-            <article class="glass p-10 rounded-[45px] article-card opacity-80 hover:opacity-100">
-                <div class="flex items-center gap-4 mb-4">
-                    <span class="text-[10px] font-black text-amber-500 uppercase tracking-[0.2em] bg-amber-500/10 px-3 py-1 rounded-full italic">Éducation</span>
-                    <span class="text-[10px] text-slate-500 uppercase tracking-widest font-bold">Décembre 2025</span>
-                </div>
-                <h3 class="text-2xl md:text-3xl font-extrabold mt-2 leading-tight">L'Université comme laboratoire <br/>du marché national</h3>
-                <p class="text-slate-400 mt-6 text-base leading-relaxed font-light">
-                    Repenser le lien entre les bancs de l'école et les besoins du secteur productif pour freiner la fuite des cerveaux.
-                </p>
-                <div class="mt-8">
-                    <a href="#" class="text-xs font-black uppercase tracking-widest gold-text border-b gold-border pb-1 hover:text-white hover:border-white transition">Lire l'analyse complète</a>
-                </div>
-            </article>
-        </div>
-    </main>
-
-    <script>
-        const btn = document.getElementById('menu-btn');
-        const menu = document.getElementById('mobile-menu');
-
-        btn.onclick = () => {
-            menu.classList.toggle('hidden');
-            menu.classList.toggle('mobile-menu-active');
-        };
-    </script>
+  <footer class="bg-[#0b192c] text-slate-300 py-12 px-6 border-t border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-6 text-xs">
+      <div class="space-y-1">
+        <p class="text-white font-bold text-sm">Sem PIERRE — Candidat • Nord-Est • Viktwa #60</p>
+        <p class="text-slate-400">Économiste &amp; fonctionnaire de l’État. Site de campagne et de réflexion citoyenne.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="apropos.html" class="hover:text-white">Biographie</a>
+        <a href="vision.html" class="hover:text-white">Vision</a>
+        <a href="confidentialite.html" class="hover:text-white">Confidentialité</a>
+        <a href="mentions-legales.html" class="hover:text-white">Mentions légales</a>
+        <a href="contact.html" class="hover:text-white">Contact</a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto mt-6 pt-6 border-t border-white/10 text-[11px] text-slate-400 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+      <span>© <span data-year>2026</span> Sem PIERRE — Bannière Viktwa #60. Tous droits réservés.</span>
+      <span class="text-slate-400">Powered by: <a href="https://futuraura.site" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline font-semibold">futuraura.site</a></span>
+    </div>
+  </footer>
+  <script src="main.js"></script>
 </body>
 </html>
